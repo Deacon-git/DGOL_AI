@@ -1,0 +1,135 @@
+.page { display: flex; flex-direction: column; gap: 20px; }
+
+.pageHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.pageHeader h2 { font-size: 22px; font-weight: 700; }
+
+.filters {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.searchBox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 6px 12px;
+  min-width: 220px;
+  color: var(--text-muted);
+}
+
+.searchBox input {
+  border: none;
+  outline: none;
+  background: transparent;
+  flex: 1;
+}
+
+.filters select {
+  padding: 7px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg-card);
+  outline: none;
+}
+
+.loading { color: var(--text-muted); padding: 40px 0; }
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.table th, .table td {
+  padding: 11px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.table th {
+  background: #f8fafc;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+
+.table tbody tr:hover { background: #f8fafc; }
+.table tbody tr:last-child td { border-bottom: none; }
+
+.btnPrimary {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background .15s;
+}
+
+.btnPrimary:hover { background: var(--primary-dark); }
+
+.btnDanger {
+  padding: 5px;
+  background: #fee2e2;
+  color: var(--danger);
+  border: none;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  transition: background .15s;
+}
+
+.btnDanger:hover { background: #fca5a5; }
+
+.btnSuccess {
+  padding: 5px;
+  background: #d1fae5;
+  color: var(--success);
+  border: none;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  transition: background .15s;
+}
+
+.btnSuccess:hover { background: #6ee7b7; }
+
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  justify-content: center;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.pagination button {
+  padding: 6px 14px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg-card);
+  font-size: 13px;
+  transition: background .15s;
+}
+
+.pagination button:hover:not(:disabled) { background: var(--bg); }
+.pagination button:disabled { opacity: .4; cursor: not-allowed; }

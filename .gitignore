@@ -1,0 +1,19 @@
+# Environment (MAI committare .env con password reali)
+.env
+
+# .NET
+bin/
+obj/
+logs/
+*.user
+.vs/
+*.suo
+
+# Node / React
+node_modules/
+dist/
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
