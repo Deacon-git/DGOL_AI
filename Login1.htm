@@ -1,0 +1,258 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html>
+<title>DGOL</title>
+<head>
+    <script src="https://ajax.aspnetcdn.com/ajax/jQuery/jquery-3.3.1.min.js"></script>
+</head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="keywords" content="cambio stagionale, solutions, applicativo cambio gomme, officine, cambio stagionale pneumatici,cambio gomme" />
+<meta name="description" content="DGOL è un applicativo web che offre a gommisti, officine meccaniche e ingrosso pneumatici la possibilità di gestire informaticamente e ovunque si trovino i/il cambio stagionale dei pneumatici della propria clientela e la memorizzazione di dove verranno stoccati." />
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=EmulateIE7">
+<link rel="icon" href="immagini/favicon.ico">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<link rel="stylesheet" href="https://www.w3schools.com/lib/w3-theme-teal.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel=stylesheet type="text/css" href="dtt.css">
+<script language="javascript" type="text/javascript">
+function PlayTest() { try { window.parent.frames('Control').NextRequest(); } catch(e) {}; }
+</script>
+<style>
+body {font-family: "Roboto", sans-serif}
+.w3-bar-block .w3-bar-item{padding:16px;font-weight:bold}
+</style>
+<body>
+
+<nav class="w3-sidebar w3-bar-block w3-collapse w3-animate-left w3-card" style="z-index:3;width:250px;background-color:#ffe100;background: linear-gradient(to right, #ffe100, #fff6b3); " id="mySidebar">
+  <a class="w3-bar-item 3-border-bottom w3-large" href="http://www.anseltechnology.it/" target = "_blank" style= "text-align: center"><img src="immagini/logo-ansel.png" style="width : 70%;"></a>
+  <a class="w3-bar-item w3-button w3-hide-large w3-large" href="javascript:void(0)" onclick="w3_close()">Close <i class="fa fa-remove"></i></a>
+
+  <a class="w3-bar-item w3-button" onclick = "window.scrollTo(0, 630);" style = "background-color: #2e9fd8; color: #ffffff; font-size: medium;background: linear-gradient(to right, #2e9fd8, #bee2f3)"><img src = "immagini/white/icons8-home-page-48.png" style = "width: 15%; margin-right: 15px;"">Home</a>
+  <a class="w3-bar-item w3-button" href="ChiSiamo.htm" ><img src = "immagini/dark/icons8-people-48.png" style = "width: 15%; margin-right: 15px;">Chi siamo?</a>
+  <a class="w3-bar-item w3-button" href="CoseDGOL.htm"><img src = "immagini/dark/icons8-wheel-48.png" style = "width: 15%; margin-right: 15px;">Cos&#39;&#232; DGOL?</a>
+  <a class="w3-bar-item w3-button" href="documenti/ListinoDGOL.pdf" target="_blank"><img src = "immagini/dark/icons8-survey-48.png" style = "width: 15%; margin-right: 15px;">Listino prezzi</a>
+  <a class="w3-bar-item w3-button" href="Contattaci.htm"><img src = "immagini/dark/icons8-rubrica-2-48.png" style = "width: 15%; margin-right: 15px;">Contatti</a>
+  <a class="w3-bar-item w3-button" href="DGOL.aspx?CMD=login"><img src = "immagini/dark/icons8-password-48.png" style = "width: 15%; margin-right: 15px;">Login</a>
+  <a id = "prova" class="w3-bar-item button" href="DGOL.aspx?CMD=registra"><img src = "immagini/button_provalo-gratis.png" style = "text-align: center;padding-top : 8px"></a>
+  <div>
+    <div id="demo" class="w3-hide">
+      <a class="w3-bar-item w3-button" href="#">Link</a>
+      <a class="w3-bar-item w3-button" href="#">Link</a>
+      <a class="w3-bar-item w3-button" href="#">Link</a>
+    </div>
+  </div>
+</nav>
+
+<div class="w3-overlay w3-hide-large w3-animate-opacity" onclick="w3_close()" style="cursor:pointer" id="myOverlay"></div>
+
+<div class="w3-main" style="margin-left:250px;background: linear-gradient(to right, #99d6ff, #e6f9ff)">
+
+<div id="myTop" class="w3-container w3-top w3-large" style = "background-color: #ffe100;background: linear-gradient(to right, #fff6b3,#ffe100);">
+  <p><i class="fa fa-bars w3-button w3-teal w3-hide-large w3-xlarge" onclick="w3_open()"></i>
+  <span id="myIntro" class="w3-hide" style = "font-weight: bold;">Home:</span></p>
+</div>
+
+<header class="w3-container" style="background-color: #2e9fd8 ; background: linear-gradient(to right, #2e9fd8, #bee2f3);">
+  <img src = "immagini/LOGO_DGOL_ANSEL.png" style = "width: 35%;padding-top: 3%">
+  <a href="DGOL.aspx?CMD=registra" style = "text-decoration: none;
+  display: inline-flex;
+  padding-left: 5%;
+  text-align: center;
+  color: #ffe100;
+  font-family:'Roboto';
+  font-weight: bold;
+  font-size: 23px;
+  text-shadow: 1px 1px 4px #000000;
+  ">
+  <div type = "w3-container">
+  <p>FATTURAZIONE ELETTRONICA<br><span><font size="6.5">READY</font></span></p>
+  </div>
+  </a>
+  <!--"DGOL.aspx?CMD=registra"-->
+  <img src = "immagini/tires.png" style = "float : right; width: 25%">
+</header>
+
+<div class="w3-container" style="padding-top: 16px; text-align: center;">
+<img src = "immagini/DGOL-BANNER-FINAL.png" alt = "immagini/DGOL-BANNER_FINAL.png" style = "width: 100%;">
+
+<hr>
+
+<style>
+    #cont_12 > div{
+      display: inline-flex;
+    }
+    #cont_12{
+      font-size : 14px;
+    }
+</style>
+
+<div class="container_12" id = "cont_12">
+            <div class="maintop">
+            <a name="a_maintop"></a>
+                              <div class="grid_3 alpha">
+                      <div class="item">
+                        <h3>Cos&#39;&#232; <strong>DGOL</strong>?</h3>
+                          <img src="immagini/logo_dgol.jpg" alt="Logo DGOL">
+                            <p><strong>DGOL</strong> nasce come applicativo per la gestione del deposito stagionale per trasformarsi fino a diventare un gestionale in grado di gestire fatturazione elettronica, magazzino e statistiche aziendali.</p>
+                        </div>
+                    </div>
+                    <div class="grid_1 alpha">
+                      <div class="itemfreccia">
+                          <img src="immagini/freccia.png" alt="Freccia distanziatrice">
+                        </div>
+                    </div>
+                  <div class="grid_3 alpha">
+                      <div class="item" style = "vertical-align: middle">
+                        <h3>Estrema facilit&#224; d&#39;uso</h3>
+                          <img src="immagini/posizione_gomme.jpg" alt="Posizione reperimento gomme">
+                            <p>Con <strong>DGOL</strong> sar&#224; semplice ed intuitivo gestire la fase di fatturazione, movimentazione del magazzino e le informazioni degli pneumatici in deposito e la posizione di stoccaggio.</p>
+                        </div>
+                    </div>
+                    <div class="grid_1 alpha" style = "display: inline-block">
+                      <div class="itemfreccia">
+                          <img src="immagini/freccia.png" alt="Freccia distanziatrice">
+                        </div>
+                    </div>
+                    <div class="grid_3 omega" style = "display: inline-block">
+                      <div class="item">
+                        <h3>Economico ed innovativo</h3>
+                          <img src="immagini/lavoro_programmato.jpg" alt="Lavoro programmato">
+                            <p>Inoltre &#232; possibile pianificare l&#39;appuntamento con i clienti, conoscere la propria agenda e quindi avere sott&#39;occhio la giornata di lavoro o stampare i documenti necessari per la documentazione del servizio erogato al cliente.</p>
+                        </div>
+                    </div>
+                              </div>
+                <div class="clear"></div>
+          </div>
+<hr>
+
+<div id="main" class = "w3-container w3-small" style = "background-color: #e6f3ff">
+  <div id="d1" class="w3-container" style = "display: inline-block;text-align: left">
+  <aside id="text-2" class="widget widget_text"><h5 class="widget-title">TECNOLOGIE E PARTNER OPERATIVI</h5>
+              <div class="textwidget"><p>Microsoft .NET Framework<br>
+              Microsoft Visual Studio<br>
+              Microsoft SQL Server<br>
+              Scantech BV<br>
+              Wess.net<br>
+              Android</p>
+              </div>
+            </aside></div>
+  <div id="d2" class="w3-container" style = "display: inline-block;text-align: left">
+    <aside id="text-3" class="widget widget_text"><h5 class="widget-title">ANSEL TECHNOLOGY SRL</h5>
+              <div class="textwidget"><p>Via Pavia, 11/B - 10098 Rivoli (TO)<br>
+              Tel./Fax: +39 011 9591868<br>
+              info@anseltechnology.it<br>
+              www.anseltechnology.it<br>
+              P.IVA/C.F. 08663450016<br>
+              R.E.A. 991627 - Cap. Sociale €50.000 int.vers.</p>
+              </div>
+            </aside></div>
+
+<div id="d3" class="w3-container" style = "display: inline-block;text-align: left">
+  <aside id="text-5" class="widget widget_text">
+              <div class="textwidget"; style="margin-top: 0px;"><a style="color: #f00;" href="http://www.anseltechnology.it/Cookies-Privacy-Ansel.pdf" target="_blank" rel="noopener"><p>Privacy e Cookies Policy</p></a>
+              </div>
+        </aside>
+
+</div>
+</div>
+
+
+<hr>
+
+<!--<h2>W3.CSS Web Site Templates</h2>
+
+<p>We have created some responsive W3CSS templates for you to use.</p>
+<p>You are free to modify, save, share, use or do whatever you want with them:</p>-->
+
+
+<!--<div class="w3-panel w3-light-grey w3-padding-16 w3-card">
+<h3 class="w3-center">Band Template</h3>
+<div class="w3-content" style="max-width:800px">
+<a href="tryw3css_templates_band.htm" target="_blank"  title="Band Demo"><img src="img_temp_band.jpg" style="width:98%;margin:20px 0" alt="Band Template"></a><br>
+<div class="w3-row">
+  <div class="w3-col m6">
+    <a href="tryw3css_templates_band.htm" target="_blank" class="w3-button w3-padding-large w3-dark-grey" style="width:98.5%">Demo</a>
+  </div>
+  <div class="w3-col m6">
+    <a href="w3css_templates.asp" class="w3-button w3-padding-large w3-dark-grey" style="width:98.5%">More Templates &raquo;</a>
+  </div>
+</div>
+</div>
+</div>
+
+<div class="w3-container w3-padding-16 w3-card" style="background-color:#eee">
+<h3 class="w3-center">Blog Template</h3>
+<div class="w3-content" style="max-width:800px">
+<img src="img_temp_blog.jpg" style="width:98%;margin:20px 0" alt="Blog Template"><br>
+<div class="w3-row">
+  <div class="w3-col m6">
+    <a href="tryw3css_templates_blog.htm" target="_blank" class="w3-button w3-padding-large w3-dark-grey" style="width:98.5%">Demo</a>
+  </div>
+  <div class="w3-col m6">
+    <a href="w3css_templates.asp" class="w3-button w3-padding-large w3-dark-grey" style="width:98.5%">More Templates &raquo;</a>
+  </div>
+</div>
+</div>
+</div>-->
+
+</div>
+
+<footer class="w3-container w3-small" style="padding:16px;
+background-color: #2e9fd8;
+background: linear-gradient(to right, #2e9fd8, #bee2f3);
+text-align: center;">
+  <p>
+<a href="http://www.anseltechnology.it/" target = "_blank">
+  <img src = "immagini/logo2.png" alt = "logo" style = "margin-right: 10px"></a>
+Copyright 
+<script type="text/javascript">
+<!--
+var data = new Date();
+document.write(data.getFullYear());
+-->
+</script>
+ - Ansel Technology SRL. Tutti i diritti riservati.</p>
+</footer>
+
+</div>
+
+<script>
+// Open and close the sidebar on medium and small screens
+function w3_open() {
+    document.getElementById("mySidebar").style.display = "block";
+    document.getElementById("myOverlay").style.display = "block";
+}
+function w3_close() {
+    document.getElementById("mySidebar").style.display = "none";
+    document.getElementById("myOverlay").style.display = "none";
+}
+
+// Change style of top container on scroll
+window.onscroll = function() {myFunction()};
+function myFunction() {
+    if (document.body.scrollTop > 80 || document.documentElement.scrollTop > 80) {
+        document.getElementById("myTop").classList.add("w3-card-4", "w3-animate-opacity");
+        document.getElementById("myIntro").classList.add("w3-show-inline-block");
+    } else {
+        document.getElementById("myIntro").classList.remove("w3-show-inline-block");
+        document.getElementById("myTop").classList.remove("w3-card-4", "w3-animate-opacity");
+    }
+}
+
+// Accordions
+function myAccordion(id) {
+    var x = document.getElementById(id);
+    if (x.className.indexOf("w3-show") == -1) {
+        x.className += " w3-show";
+        x.previousElementSibling.className += " w3-theme";
+    } else {
+        x.className = x.className.replace("w3-show", "");
+        x.previousElementSibling.className =
+        x.previousElementSibling.className.replace(" w3-theme", "");
+    }
+}
+</script>
+
+</body>
+</html>

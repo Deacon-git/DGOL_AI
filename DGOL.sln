@@ -1,0 +1,35 @@
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "DGOL", ".", "{CC358C8A-1737-4933-890C-385A44431B5F}"
+  ProjectSection(WebsiteProperties) = preProject
+    TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+    Debug.AspNetCompiler.VirtualPath = "/CSharp"
+    Debug.AspNetCompiler.PhysicalPath = "c:\users\berto\documents\instant developer projects\dgol\csharp\"
+    Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\CSharp\"
+    Debug.AspNetCompiler.Updateable = "true"
+    Debug.AspNetCompiler.ForceOverwrite = "true"
+    Debug.AspNetCompiler.FixedNames = "false"
+    Debug.AspNetCompiler.Debug = "True"
+    Release.AspNetCompiler.VirtualPath = "/CSharp"
+    Release.AspNetCompiler.PhysicalPath = "c:\users\berto\documents\instant developer projects\dgol\csharp\"
+    Release.AspNetCompiler.TargetPath = "PrecompiledWeb\CSharp\"
+    Release.AspNetCompiler.Updateable = "true"
+    Release.AspNetCompiler.ForceOverwrite = "true"
+    Release.AspNetCompiler.FixedNames = "false"
+    Release.AspNetCompiler.Debug = "False"
+    VWDPort = "1308"
+    DefaultWebSiteLanguage = "Visual C#"
+  EndProjectSection
+EndProject
+Global
+  GlobalSection(SolutionConfigurationPlatforms) = preSolution
+    Debug|.NET = Debug|.NET
+  EndGlobalSection
+  GlobalSection(ProjectConfigurationPlatforms) = postSolution
+    {CC358C8A-1737-4933-890C-385A44431B5F}.Debug|.NET.ActiveCfg = Debug|.NET
+    {CC358C8A-1737-4933-890C-385A44431B5F}.Debug|.NET.Build.0 = Debug|.NET
+  EndGlobalSection
+  GlobalSection(SolutionProperties) = preSolution
+    HideSolutionNode = FALSE
+  EndGlobalSection
+EndGlobal

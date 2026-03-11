@@ -1,0 +1,166 @@
+
+/* *************************************************/
+/* Classe applicata al contenitore della caption   */
+/* della form                                      */
+/* *************************************************/
+.form-caption-container {
+  height: 30px;
+  line-height: 30px;
+  font-size: 14pt;
+}
+
+/* *************************************************/
+/* Classe applicata al testo della caption         */
+/* della form                                      */
+/* *************************************************/
+.form-caption-text {
+  height: 40px;
+  line-height: 40px;
+}
+
+/* *************************************************/
+/* *************************************************/
+/*                                                 */
+/*   Classi per l'header dell'applicazione         */
+/*                                                 */
+/* *************************************************/
+/* *************************************************/
+/* *************************************************/
+/* Elemento DIV che contiene l'header              */
+/* *************************************************/
+#header-container {
+  height: 40px;
+  line-height: 40px;
+}
+
+/* Rimuove schermata videate aperte menu */
+/*
+.form-list-header, .form-list-entry-container, .form-list-active-item
+{
+display: none
+}
+
+.form-list-close-all-button {
+display: none
+}
+*/
+.frame-toolbar-container {
+  background-color: #2E9FD8;
+  color: #FFFF00;
+}
+
+/* *************************************************/
+/* Questa classe rappresenta la testata del        */
+/* command set (EVIDENZIATA)                       */
+/* (le classi con -hover sono necessarie per IE6)  */
+/* *************************************************/
+.menu-commandset-level-1:hover,
+.menu-commandset-level-1-hover {
+  background-color: #2E9FD8;
+}
+.menu-commandset-level-1:hover .menu-commandset-link-level-1,
+.menu-commandset-level-1-hover .menu-commandset-link-level-1 {
+  color:  #FFFF00;
+}
+.menu-commandset-level-2:hover,
+.menu-commandset-level-2-hover {
+  background-color: #2E9FD8;
+}
+.menu-commandset-level-2:hover .menu-commandset-link-level-2,
+.menu-commandset-level-2-hover .menu-commandset-link-level-2 {
+  color:  #FFFF00;
+}
+.menu-commandset-level-3:hover,
+.menu-commandset-level-3-hover {
+  background-color: #2E9FD8;
+}
+.menu-commandset-level-3:hover .menu-commandset-link-level-3,
+.menu-commandset-level-3-hover .menu-commandset-link-level-3 {
+  color:  #FFFF00;
+}
+.menu-commandset-level-4:hover,
+.menu-commandset-level-4-hover {
+  background-color: #2E9FD8;
+}
+.menu-commandset-level-4:hover .menu-commandset-link-level-4,
+.menu-commandset-level-4-hover .menu-commandset-link-level-4 {
+  color:  #FFFF00;
+}
+
+/* *************************************************/
+/* Questa classe rappresenta la testata del        */
+/* command (EVIDENZIATA)                           */
+/* (le classi con -hover sono necessarie per IE6)  */
+/* *************************************************/
+.menu-command-level-1:hover,
+.menu-command-level-1-hover {
+  background-color: #2E9FD8;
+}
+.menu-command-level-2:hover,
+.menu-command-level-2-hover {
+  background-color: #2E9FD8;
+}
+.menu-command-level-2:hover .menu-command-link-level-2,
+.menu-command-level-2-hover .menu-command-link-level-2 {
+  color: #FFFF00;
+}
+.menu-command-level-3:hover,
+.menu-command-level-3-hover {
+  background-color: #2E9FD8;
+}
+.menu-command-level-3:hover .menu-command-link-level-3,
+.menu-command-level-3-hover .menu-command-link-level-3 {
+  color: #FFFF00;
+}
+.menu-command-level-4:hover,
+.menu-command-level-4-hover {
+  background-color: #2E9FD8;
+}
+.menu-command-level-4:hover .menu-command-link-level-4,
+.menu-command-level-4-hover .menu-command-link-level-4 {
+  color: #FFFF00;
+}
+
+BODY {
+  background-color: #2E9FD8;
+
+}
+
+
+.popup-icon-div {
+   visibility: hidden !important;
+   width: 0px !important;
+   
+}
+
+#fld:0:1:32:lb SPAN {
+  background: transparent !important;
+}
+
+/* *************************************************/
+/* Questa classe rappresenta i bottoni utilizzati   /
+/* nelle videate.                                   /
+/* *************************************************/
+.panel-value-button{
+    background-color: #2e9fd8;
+    color : #000000;
+}
+.panel-value-button:hover,
+.panel-value-button-hover{
+    background-color: #35b6f7;
+}
+
+
+.home_dgol {
+ -moz-user-select:none;
+ cursor:default;
+}
+.home_dgol:hover {
+    transform: scale(1.06);
+    cursor:pointer;
+    padding-top:5px;
+    
+}
+
+
+
